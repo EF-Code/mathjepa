@@ -1,0 +1,54 @@
+{
+  "dataset": "ProofNet-Verified, all Rudin chapter-4 statements",
+  "proofnet": "57c4e00534b242138713909050dcaf2162e34c4b",
+  "mathlib": "5ed2965256430c3649e86755f9576b54eca72435",
+  "ids": [
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "heartbeat": 40000,
+  "budgets": [
+    1,
+    2,
+    4,
+    8,
+    12
+  ],
+  "train": "77 previously authored statements; no textbook reference proofs",
+  "architecture": [
+    "clause mean-pooling",
+    "one self-attention block over goal and hypothesis clauses"
+  ],
+  "loss": [
+    "EMA latent regression, projected variance/covariance floor",
+    "same plus one-sided upstream spread penalty with detached demand (SADL-inspired surrogate, not reproduction)"
+  ],
+  "planning": [
+    "root-only",
+    "prefix plus closure with prospective two-step latent scoring"
+  ],
+  "controls": [
+    "training-only fixed order",
+    "token-similarity retrieval from training states"
+  ],
+  "endpoint": "Lean-accepted proofs at equal action counts. Count all failed attempts. Report reachable ceiling separately. No holdout tuning; not a matched-wall-time experiment."
+}
