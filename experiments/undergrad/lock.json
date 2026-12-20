@@ -1,0 +1,66 @@
+{
+  "proofnet_verified": "57c4e00534b242138713909050dcaf2162e34c4b",
+  "mathlib": "5ed2965256430c3649e86755f9576b54eca72435",
+  "lean": "4.34.0",
+  "textbook": "Axler",
+  "ids": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210
+  ],
+  "budgets": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "tactics": [
+    "assumption",
+    "rfl",
+    "simp",
+    "simp_all",
+    "aesop",
+    "grind",
+    "intro_then_aesop",
+    "ext_then_simp",
+    "split_then_aesop",
+    "exact_query",
+    "intro_then_exact_query",
+    "ext_then_aesop"
+  ],
+  "per_trial_heartbeats": 60000,
+  "notes": [
+    "No benchmark reference proof fields are provided to training or scoring.",
+    "Same tactic slate under training-calibrated greedy coverage and three JEPA seeds. Compare full-slate coverage ceiling separately.",
+    "Every accepted candidate is replayed as a standalone proof without tracing or placeholders, then audited for allowed axioms. Query tactics may reuse library facts; this tests formal proof search, not independent rediscovery.",
+    "Tactic-attempt budgets differ from elapsed-time budgets. No broad college-level claim from one textbook."
+  ]
+}
