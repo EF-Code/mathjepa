@@ -5,7 +5,8 @@ try:
     from .run import benchmark,git,HERE,run_lean,IMPORTS,ACTIONS
     from .batch import batch
 except ImportError:
-    from run import benchmark,verify_one,git,HERE
+    from run import benchmark,git,HERE,run_lean,IMPORTS,ACTIONS
+    from batch import batch
 
 def main():
     p=argparse.ArgumentParser()
