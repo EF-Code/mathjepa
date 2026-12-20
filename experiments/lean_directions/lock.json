@@ -1,0 +1,25 @@
+{
+  "dataset": "ProofNet-Verified at 57c4e00534b242138713909050dcaf2162e34c4b; lowest 10 numeric Munkres indices, no filtering by outcome; incomplete stays in denominator",
+  "lean": "4.34.0",
+  "mathlib": "5ed2965256430c3649e86755f9576b54eca72435",
+  "candidate_cap": 12,
+  "heartbeat_per_candidate": 30000,
+  "native_heartbeat": 360000,
+  "closure": [
+    "assumption",
+    "solve_by_elim",
+    "simp_all"
+  ],
+  "variants": [
+    "raw strict",
+    "directions strict",
+    "raw deferred",
+    "directions deferred"
+  ],
+  "identity": [
+    "fully-qualified name",
+    "direction"
+  ],
+  "known_control": "separate imported equivalence and explicit typeclass-evidence canaries; never count them as fresh solves",
+  "scope": "Intros common to all arms, one candidate application plus common bounded closer. Native exact? is a separate comparison, not a matched action competitor. Equal candidate and heartbeat caps do not establish equal elapsed budgets."
+}
