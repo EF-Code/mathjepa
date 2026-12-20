@@ -15,11 +15,10 @@ private def stateView : TacticM String := do
   return String.intercalate "\n<GOAL>\n" out.toList
 
 private def act (t : TSyntax `tactic) (limit : Nat := 48000) : TacticM Bool := do
-  try
+  tryCatchRuntimeEx (do
     withTheReader Core.Context (fun c => { c with maxHeartbeats := limit * 1000 }) <|
       withOptions (fun opt => maxHeartbeats.set opt limit) <| withCurrHeartbeats <| withoutRecover <| evalTactic t
-    return true
-  catch _ => return false
+    return true) (fun _ => pure false)
 
 private def traceOne (anchor : Tactic.SavedState) (name : Name) (view : String)
     (intro : Bool) (idx : Nat) : TacticM Json := do
