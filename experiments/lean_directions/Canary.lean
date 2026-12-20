@@ -28,6 +28,15 @@ theorem deferred_fixture (α : Type) (h : Nonempty (Marker α)) : Result α := b
   dj_apply DirectionFixture.viaMarker 0 1
   exact Classical.choice h
 
+theorem interaction_fixture (α : Type) (ha : Antecedent)
+    (hm : Nonempty (Marker α)) : Result α := by
+  fail_if_success dj_apply DirectionFixture.coupled 0 0
+  fail_if_success dj_apply DirectionFixture.coupled 0 1
+  fail_if_success dj_apply DirectionFixture.coupled 1 0
+  dj_apply DirectionFixture.coupled 1 1
+  all_goals (first | exact ha | exact Classical.choice hm)
+
+#print axioms interaction_fixture
 #print axioms direction_forward
 #print axioms direction_backward
 #print axioms deferred_fixture
