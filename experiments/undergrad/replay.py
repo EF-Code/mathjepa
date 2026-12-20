@@ -1,8 +1,9 @@
 """Independently rerun accepted textbook proofs without a model or trace."""
-import argparse, concurrent.futures, json
+import argparse, json
 from pathlib import Path
 try:
-    from .run import benchmark,verify_one,git,HERE
+    from .run import benchmark,git,HERE,run_lean,IMPORTS,ACTIONS
+    from .batch import batch
 except ImportError:
     from run import benchmark,verify_one,git,HERE
 
@@ -20,11 +21,10 @@ def main():
     assert set(held)=={c["id"] for c in r["holdout"]}
     assert all(held[c["id"]]["statement_sha256"]==c["statement_sha256"] for c in r["holdout"])
     ok=[c for c in r["candidate_results"] if c["status"]=="accepted"]
-    def one(c):
-        v,h=verify_one(a.mathlib,held[c["id"]],c["action"],lock["per_trial_heartbeats"],a.out)
-        if v!="accepted" or h!=c["proof_sha256"]:
-            raise ValueError(f"proof did not replay: {c['id']} / {c['action']}")
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool: list(pool.map(one,ok))
+    jobs=[(held[c["id"]],c["action"],ACTIONS[c["action"]]) for c in ok]
+    got=batch(a.mathlib,jobs,lock["per_trial_heartbeats"],a.out,run_lean,IMPORTS)
+    expected={(c["id"],c["action"]):("accepted",c["proof_sha256"]) for c in ok}
+    if got!=expected: raise ValueError("independent replay mismatch")
     print(f"Independently verified {len(ok)} exact certificate(s) on {len({c['id'] for c in ok})} goals.")
 
 if __name__=="__main__": main()
