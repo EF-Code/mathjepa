@@ -1,0 +1,40 @@
+{
+  "lean": "4.34.0",
+  "mathlib": "5ed2965256430c3649e86755f9576b54eca72435",
+  "proofnet": "57c4e00534b242138713909050dcaf2162e34c4b",
+  "fresh": "all ProofNet-Verified entries labelled Pugh; inclusion from metadata alone",
+  "regression": "all Rudin chapter 2 or 3; previously tested and never scored as fresh",
+  "arms": [
+    "raw apply plus ordinary closure",
+    "bind 0–3 arguments with assumption and local elimination",
+    "same binding and optional fixed fact deductions"
+  ],
+  "rules": [
+    "StrictMono.tendsto_atTop",
+    "StrictAnti.tendsto_atBot",
+    "UniformContinuous.continuous",
+    "Continuous.continuousOn",
+    "IsCompact.isClosed"
+  ],
+  "sameBudget": {
+    "maxHeartbeatsPerCandidateArm": 60000,
+    "maxCandidatePerAnchor": 16,
+    "anchors": [
+      "root",
+      "after intros, if different"
+    ],
+    "outcomes": [
+      1,
+      4,
+      8,
+      16,
+      32
+    ]
+  },
+  "audit": "Run successful scripts in independent Lean processes, restore the environment between scripts, reject nonstandard axioms. Record cold proof state, candidate applicability, unresolved obligations and final verified closure separately. Capped candidate counts are not equal wall time.",
+  "integration": [
+    "ZetaReplay: statement-only split and retrieval-vs-application diagnosis",
+    "Gödel: bounded candidates and independently checked proof scripts; no paused open problem is resumed",
+    "Mechanism Twins: carry both controls from the same saved proof state with fixed candidates and budget"
+  ]
+}
