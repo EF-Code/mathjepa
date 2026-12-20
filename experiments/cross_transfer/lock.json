@@ -11,7 +11,6 @@
   ],
   "rules": [
     "StrictMono.tendsto_atTop",
-    "StrictAnti.tendsto_atBot",
     "UniformContinuous.continuous",
     "Continuous.continuousOn",
     "IsCompact.isClosed"
@@ -36,5 +35,6 @@
     "ZetaReplay: statement-only split and retrieval-vs-application diagnosis",
     "Gödel: bounded candidates and independently checked proof scripts; no paused open problem is resumed",
     "Mechanism Twins: carry both controls from the same saved proof state with fixed candidates and budget"
-  ]
+  ],
+  "preflight": "Removed an unavailable optional rule name before any goals were scored."
 }
