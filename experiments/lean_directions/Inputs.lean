@@ -18,4 +18,7 @@ inductive Result (α : Type) : Prop where
 theorem viaMarker (α : Type) [Marker α] : Result α :=
   Result.make (Marker.token α)
 
+theorem coupled (α : Type) [Marker α] : Antecedent ↔ Result α :=
+  ⟨fun _ => viaMarker α, fun _ => Antecedent.make⟩
+
 end DirectionFixture
