@@ -1,0 +1,7 @@
+# Locked rewrite difficulty ladder
+
+72 independent ordered goals (no duplicate or reverse-pair overlap), eight per cell of three structure slices (addition, multiplication, mixed) and three exact shortest-distance tiers (1–2, 3–4, 5–8). BFS selects the difficulty; distance and reference paths are not inference inputs. Training uses three- and four-leaf trees; holdouts use five and six. Hardness is measured within the rewrite alphabet, not by human or olympiad difficulty. The mixed slice represents composition under the same rules, not unseen rule transfer.
+
+Train on 3,600 distinct three-action trajectories. Require Lean audit of every distinct training edge and twice replay every exact submitted proof. Use paired seeds 17, 29, 43, common architecture and 16 epochs. Compare one-step JEPA, multi-step JEPA with and without two-step inference, direct progress supervision from exact training-only graph distances, and fixed-order plus bidirectional BFS. Rank from available legal actions before applying, and count every application including repeated states for every arm. Two-step inference considers only second moves at disjoint paths, which remain legal without computing the intermediate successor. Report wall time separately (equal application count is not equal compute).
+
+Primary endpoint: Lean-accepted count at 128 applications by tier, structure, and paired seed. Secondary endpoints: 16 and 48 applications; elapsed search time; proof chain length. No model, recipe, or budget is selected on held-out results.
