@@ -1,0 +1,450 @@
+{
+  "fresh_ablation": {
+    "selected": [],
+    "rules": [
+      "StrictMono.tendsto_atTop",
+      "UniformContinuous.continuous",
+      "Continuous.continuousOn",
+      "IsCompact.isClosed"
+    ],
+    "accepted": {}
+  },
+  "regression_ablation": {
+    "selected": [
+      {
+        "goal": 162,
+        "index": 2,
+        "arm": "bind_facts",
+        "name": "tendsto_nhds_of_cauchySeq_of_subseq",
+        "plan": [
+          "ct_fact_bind tendsto_nhds_of_cauchySeq_of_subseq"
+        ],
+        "sha256": "0ebb2ab5129ac5216ed05d5ee8c04790daab4545a91bcef052e9cbb251bb9739"
+      }
+    ],
+    "accepted_after_removal": {
+      "162": {
+        "StrictMono.tendsto_atTop": false,
+        "UniformContinuous.continuous": true,
+        "Continuous.continuousOn": true,
+        "IsCompact.isClosed": true
+      }
+    },
+    "lean_status": 1
+  },
+  "fresh_portfolio": {
+    "apply_only": {
+      "solved": {
+        "1": 3,
+        "4": 3,
+        "8": 3,
+        "16": 3,
+        "32": 3
+      },
+      "used": 159,
+      "rows": [
+        {
+          "id": 135,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 136,
+          "attempts": 12,
+          "winner": null
+        },
+        {
+          "id": 137,
+          "attempts": 1,
+          "winner": [
+            1,
+            0,
+            "apply"
+          ]
+        },
+        {
+          "id": 138,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 139,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 140,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 141,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 319,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 320,
+          "attempts": 1,
+          "winner": [
+            1,
+            0,
+            "apply"
+          ]
+        },
+        {
+          "id": 321,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 322,
+          "attempts": 1,
+          "winner": [
+            1,
+            0,
+            "apply"
+          ]
+        },
+        {
+          "id": 323,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 324,
+          "attempts": 0,
+          "winner": null
+        },
+        {
+          "id": 325,
+          "attempts": 16,
+          "winner": null
+        }
+      ]
+    },
+    "retry_after_rejection": {
+      "solved": {
+        "1": 3,
+        "4": 3,
+        "8": 3,
+        "16": 3,
+        "32": 3
+      },
+      "used": 282,
+      "rows": [
+        {
+          "id": 135,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 136,
+          "attempts": 13,
+          "winner": null
+        },
+        {
+          "id": 137,
+          "attempts": 1,
+          "winner": [
+            1,
+            0,
+            "apply"
+          ]
+        },
+        {
+          "id": 138,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 139,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 140,
+          "attempts": 30,
+          "winner": null
+        },
+        {
+          "id": 141,
+          "attempts": 20,
+          "winner": null
+        },
+        {
+          "id": 319,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 320,
+          "attempts": 1,
+          "winner": [
+            1,
+            0,
+            "apply"
+          ]
+        },
+        {
+          "id": 321,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 322,
+          "attempts": 1,
+          "winner": [
+            1,
+            0,
+            "apply"
+          ]
+        },
+        {
+          "id": 323,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 324,
+          "attempts": 0,
+          "winner": null
+        },
+        {
+          "id": 325,
+          "attempts": 24,
+          "winner": null
+        }
+      ]
+    }
+  },
+  "regression_portfolio": {
+    "apply_only": {
+      "solved": {
+        "1": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0,
+        "32": 0
+      },
+      "used": 261,
+      "rows": [
+        {
+          "id": 155,
+          "attempts": 13,
+          "winner": null
+        },
+        {
+          "id": 156,
+          "attempts": 1,
+          "winner": null
+        },
+        {
+          "id": 157,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 158,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 159,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 160,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 161,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 162,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 163,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 338,
+          "attempts": 7,
+          "winner": null
+        },
+        {
+          "id": 339,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 340,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 341,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 342,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 343,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 344,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 345,
+          "attempts": 16,
+          "winner": null
+        },
+        {
+          "id": 346,
+          "attempts": 16,
+          "winner": null
+        }
+      ]
+    },
+    "retry_after_rejection": {
+      "solved": {
+        "1": 0,
+        "4": 0,
+        "8": 1,
+        "16": 1,
+        "32": 1
+      },
+      "used": 469,
+      "rows": [
+        {
+          "id": 155,
+          "attempts": 25,
+          "winner": null
+        },
+        {
+          "id": 156,
+          "attempts": 1,
+          "winner": null
+        },
+        {
+          "id": 157,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 158,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 159,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 160,
+          "attempts": 30,
+          "winner": null
+        },
+        {
+          "id": 161,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 162,
+          "attempts": 5,
+          "winner": [
+            5,
+            2,
+            "bind_facts"
+          ]
+        },
+        {
+          "id": 163,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 338,
+          "attempts": 9,
+          "winner": null
+        },
+        {
+          "id": 339,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 340,
+          "attempts": 22,
+          "winner": null
+        },
+        {
+          "id": 341,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 342,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 343,
+          "attempts": 25,
+          "winner": null
+        },
+        {
+          "id": 344,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 345,
+          "attempts": 32,
+          "winner": null
+        },
+        {
+          "id": 346,
+          "attempts": 32,
+          "winner": null
+        }
+      ]
+    }
+  },
+  "historical_rudin_162": {
+    "native_index": 3,
+    "lexical": 2,
+    "JEPA_terminal": [
+      1,
+      1,
+      5
+    ],
+    "JEPA_closable": [
+      1,
+      2,
+      1
+    ],
+    "retrospective": true
+  }
+}
