@@ -7,8 +7,10 @@ from torch import nn
 from torch.nn import functional as F
 try:
     from .training import statements
+    from .batch import batch
 except ImportError:
     from training import statements
+    from batch import batch
 
 HERE=Path(__file__).parent
 ACTIONS=("assumption","rfl","simp","simp_all","aesop","grind",
@@ -16,6 +18,7 @@ ACTIONS=("assumption","rfl","simp","simp_all","aesop","grind",
          "exact?","intro; all_goals exact?","ext; all_goals aesop")
 ALLOWED={"propext","Classical.choice","Quot.sound"}
 WIDTH=512
+IMPORTS="import Mathlib.Analysis.InnerProductSpace.Spectrum\nimport Mathlib.Algebra.Polynomial.Roots\nimport Mathlib.Algebra.Polynomial.Derivative\nimport Aesop\n"
 def digest(x): return hashlib.sha256(x).hexdigest()
 def write(path,x): path.write_text(json.dumps(x,ensure_ascii=False,separators=(",",":"))+"\n")
 def git(path): return subprocess.check_output(["git","-C",str(path),"rev-parse","HEAD"],text=True).strip()
@@ -23,7 +26,7 @@ def git(path): return subprocess.check_output(["git","-C",str(path),"rev-parse",
 def run_lean(mathlib,text,timeout=480):
     with tempfile.TemporaryDirectory() as d:
         p=Path(d)/"Bench.lean";p.write_text(text)
-        ans=subprocess.run(["lake","env","lean",str(p)],cwd=mathlib,capture_output=True,text=True,timeout=timeout)
+        ans=subprocess.run(["lake","env","lean","-j2",str(p)],cwd=mathlib,capture_output=True,text=True,timeout=timeout)
     return ans.returncode, ans.stdout+"\n"+ans.stderr
 
 def benchmark(root,locked):
@@ -48,7 +51,7 @@ def trace(cases,mathlib,hb,phase,logpath):
     template=(HERE/"Probe.lean").read_text()
     assert template.startswith("import Lean\n")
     # Use distinct header scopes; anonymous examples cannot be cited as lemmas.
-    lines=["import Mathlib\n",template.removeprefix("import Lean\n"),
+    lines=[IMPORTS,template.removeprefix("import Lean\n"),
            "\nset_option linter.unusedTactic false\nset_option linter.unusedVariables false\n",
            f"set_option maxHeartbeats {hb}\n"]
     for index,c in enumerate(cases):
@@ -132,7 +135,7 @@ def fixed_portfolio(obs):
 
 def verify_one(mathlib,case,a,hb,certdir):
     body=case["body"]
-    code=case["header"]+f"\n\nset_option maxHeartbeats {hb} in\ntheorem mj_proof {body} := by\n  classical\n  {ACTIONS[a]}\n\n#print axioms mj_proof\n"
+    code=IMPORTS+case["header"].removeprefix("import Mathlib\n")+f"\n\nset_option maxHeartbeats {hb} in\ntheorem mj_proof {body} := by\n  classical\n  {ACTIONS[a]}\n\n#print axioms mj_proof\n"
     try: rc,out=run_lean(mathlib,code,timeout=90)
     except subprocess.TimeoutExpired: return "replay_timeout",None
     m=re.search(r"'mj_proof' (?:does not depend on any axioms|depends on axioms: \[([^\]]*)\])",out)
@@ -182,14 +185,14 @@ def main():
     ranked={s:{i:rank(model,x) for i,x in roots.items()} for s,(model,_) in models.items()}
     jobs=[(c,a) for c in held for a,r in matrix[c["id"]].items() if r and r["solved"]]
     print("Potential proof replays:",len(jobs),"visible holdout states:",sum(bool(x) for x in roots.values()),flush=True)
-    verified={}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
-        futures={pool.submit(verify_one,args.mathlib,c,a,hb,out/"proofs"):(c["id"],a) for c,a in jobs}
-        for fut in concurrent.futures.as_completed(futures): verified[futures[fut]]=fut.result()
+    jobs=[(c,a,ACTIONS[a]) for c,a in jobs]
+    verified=batch(args.mathlib,jobs,hb,out/"proofs",run_lean,IMPORTS)
+    identical=batch(args.mathlib,jobs,hb,out/"proofs-second",run_lean,IMPORTS)
+    if identical!=verified: raise ValueError("independent audit disagreement")
     variants={"fixed":{i:base for i in roots}}
     variants.update({f"jepa-{seed}":o for seed,o in ranked.items()})
     reports={k:summarize(matrix,o,roots,verified,lock["budgets"]) for k,o in variants.items()}
-    receipt=dict(training_statements=len(tr),training_trials=len(rows),parameters=sum(p.numel() for p in World().parameters()),
+    receipt=dict(imports=IMPORTS.splitlines(),training_statements=len(tr),training_trials=len(rows),parameters=sum(p.numel() for p in World().parameters()),
         training_statement_sha256=digest("\n".join(statements()).encode()),
         training_trace_sha256=digest((out/"train.trace").read_bytes()),torch=torch.__version__,
         training_losses={s:loss for s,(_,loss) in models.items()},budgets=lock["budgets"],fixed_order=base,actions=ACTIONS,
