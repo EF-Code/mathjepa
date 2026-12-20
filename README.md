@@ -42,3 +42,7 @@ python -m proofjepa.pilot run --lean /path/to/lean-4.34.0/bin/lean
 The holdout is committed in advance. Do not regenerate it when rerunning.
 
 The first run is recorded in [the pilot report](experiments/README.md).
+
+## Difficulty ladder and transfer
+
+The [second experiment](experiments/rewrite_ladder) tests 120 frozen goals across three proof-length tiers, including zero-shot transfer to lists and Booleans. It publishes exact Lean replay receipts and compares the trained agents with bidirectional symbolic search.
