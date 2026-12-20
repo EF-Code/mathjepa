@@ -40,3 +40,5 @@ python -m proofjepa.pilot run --lean /path/to/lean-4.34.0/bin/lean
 ```
 
 The holdout is committed in advance. Do not regenerate it when rerunning.
+
+The first run is recorded in [the pilot report](experiments/README.md).

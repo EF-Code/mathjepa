@@ -1,0 +1,1322 @@
+{
+  "evaluations": [
+    {
+      "arm": "fixed",
+      "checked_proofs": 1,
+      "heldout_latent_rank": null,
+      "heldout_latent_std": null,
+      "proof_bundle_sha256": "ad8bc8513f09b1a53ca6c4ee575e9407ef8a91b1fa7456845491983d83682942",
+      "rows": [
+        {
+          "checks": 96,
+          "id": 0,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 1,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 2,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 3,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 4,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 5,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 6,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 7,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 47,
+          "id": 8,
+          "min_steps": 3,
+          "path_length": 3,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 9,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 10,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 11,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 12,
+          "min_steps": 3,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 13,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 14,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 15,
+          "min_steps": 3,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 16,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 17,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 18,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 19,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 20,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 21,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 22,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 23,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        }
+      ],
+      "search_seconds": 0.017328762000005327,
+      "seed": null,
+      "solved_by_budget": {
+        "8": 0,
+        "32": 0,
+        "96": 1
+      },
+      "train_seconds": 6.209999980910652e-07,
+      "training_last_batch_loss": null
+    },
+    {
+      "arm": "jepa",
+      "checked_proofs": 6,
+      "heldout_latent_rank": 23,
+      "heldout_latent_std": 1.0366214513778687,
+      "proof_bundle_sha256": "d441153d8f14b677b4dd60a4655e14a34617a4cc41695e4f59aa9241f4aced6e",
+      "rows": [
+        {
+          "checks": 96,
+          "id": 0,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 79,
+          "id": 1,
+          "min_steps": 5,
+          "path_length": 7,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 2,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 3,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 4,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 20,
+          "id": 5,
+          "min_steps": 4,
+          "path_length": 4,
+          "solved": true
+        },
+        {
+          "checks": 61,
+          "id": 6,
+          "min_steps": 5,
+          "path_length": 6,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 7,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 3,
+          "id": 8,
+          "min_steps": 3,
+          "path_length": 3,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 9,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 10,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 11,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 12,
+          "min_steps": 3,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 13,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 19,
+          "id": 14,
+          "min_steps": 5,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 43,
+          "id": 15,
+          "min_steps": 3,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 16,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 17,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 18,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 19,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 20,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 21,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 22,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 23,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        }
+      ],
+      "search_seconds": 0.22538529400000584,
+      "seed": 17,
+      "solved_by_budget": {
+        "8": 1,
+        "32": 3,
+        "96": 6
+      },
+      "train_seconds": 1.2333708040000033,
+      "training_last_batch_loss": 0.37811875343322754
+    },
+    {
+      "arm": "contrastive",
+      "checked_proofs": 9,
+      "heldout_latent_rank": 23,
+      "heldout_latent_std": 0.2822989523410797,
+      "proof_bundle_sha256": "108c2dad0ee7a7d40c328b5e58eec95f04c15587eb115a4c77e22ed6c92b4da3",
+      "rows": [
+        {
+          "checks": 96,
+          "id": 0,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 49,
+          "id": 1,
+          "min_steps": 5,
+          "path_length": 8,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 2,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 3,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 4,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 14,
+          "id": 5,
+          "min_steps": 4,
+          "path_length": 4,
+          "solved": true
+        },
+        {
+          "checks": 87,
+          "id": 6,
+          "min_steps": 5,
+          "path_length": 7,
+          "solved": true
+        },
+        {
+          "checks": 25,
+          "id": 7,
+          "min_steps": 6,
+          "path_length": 6,
+          "solved": true
+        },
+        {
+          "checks": 7,
+          "id": 8,
+          "min_steps": 3,
+          "path_length": 3,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 9,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 10,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 11,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 12,
+          "min_steps": 3,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 13,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 94,
+          "id": 14,
+          "min_steps": 5,
+          "path_length": 7,
+          "solved": true
+        },
+        {
+          "checks": 16,
+          "id": 15,
+          "min_steps": 3,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 16,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 17,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 18,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 28,
+          "id": 19,
+          "min_steps": 5,
+          "path_length": 7,
+          "solved": true
+        },
+        {
+          "checks": 54,
+          "id": 20,
+          "min_steps": 5,
+          "path_length": 7,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 21,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 22,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 23,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        }
+      ],
+      "search_seconds": 0.25468832900000393,
+      "seed": 17,
+      "solved_by_budget": {
+        "8": 1,
+        "32": 5,
+        "96": 9
+      },
+      "train_seconds": 1.2732653529999993,
+      "training_last_batch_loss": 0.008651018142700195
+    },
+    {
+      "arm": "jepa",
+      "checked_proofs": 5,
+      "heldout_latent_rank": 23,
+      "heldout_latent_std": 1.0842112302780151,
+      "proof_bundle_sha256": "ad892a0cee1eb8db56301f04d50017a55b2f195a12a9b92ca2be26b48aa85aad",
+      "rows": [
+        {
+          "checks": 96,
+          "id": 0,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 1,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 2,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 67,
+          "id": 3,
+          "min_steps": 4,
+          "path_length": 6,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 4,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 12,
+          "id": 5,
+          "min_steps": 4,
+          "path_length": 4,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 6,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 7,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 8,
+          "min_steps": 3,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 9,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 10,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 11,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 12,
+          "min_steps": 3,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 13,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 21,
+          "id": 14,
+          "min_steps": 5,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 9,
+          "id": 15,
+          "min_steps": 3,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 16,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 17,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 18,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 19,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 36,
+          "id": 20,
+          "min_steps": 5,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 21,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 22,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 23,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        }
+      ],
+      "search_seconds": 0.18661330899999484,
+      "seed": 29,
+      "solved_by_budget": {
+        "8": 0,
+        "32": 3,
+        "96": 5
+      },
+      "train_seconds": 1.2491442700000164,
+      "training_last_batch_loss": 0.212397962808609
+    },
+    {
+      "arm": "contrastive",
+      "checked_proofs": 13,
+      "heldout_latent_rank": 23,
+      "heldout_latent_std": 0.271790087223053,
+      "proof_bundle_sha256": "189c73f6afcf83a5cc98cf27ab8f100d376bbb2dd026fcdbf469acd64ca06efc",
+      "rows": [
+        {
+          "checks": 93,
+          "id": 0,
+          "min_steps": 6,
+          "path_length": 12,
+          "solved": true
+        },
+        {
+          "checks": 35,
+          "id": 1,
+          "min_steps": 5,
+          "path_length": 10,
+          "solved": true
+        },
+        {
+          "checks": 17,
+          "id": 2,
+          "min_steps": 6,
+          "path_length": 7,
+          "solved": true
+        },
+        {
+          "checks": 32,
+          "id": 3,
+          "min_steps": 4,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 4,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 24,
+          "id": 5,
+          "min_steps": 4,
+          "path_length": 4,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 6,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 31,
+          "id": 7,
+          "min_steps": 6,
+          "path_length": 6,
+          "solved": true
+        },
+        {
+          "checks": 25,
+          "id": 8,
+          "min_steps": 3,
+          "path_length": 3,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 9,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 10,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 11,
+          "id": 11,
+          "min_steps": 6,
+          "path_length": 6,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 12,
+          "min_steps": 3,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 13,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 32,
+          "id": 14,
+          "min_steps": 5,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 8,
+          "id": 15,
+          "min_steps": 3,
+          "path_length": 4,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 16,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 17,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 18,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 42,
+          "id": 19,
+          "min_steps": 5,
+          "path_length": 8,
+          "solved": true
+        },
+        {
+          "checks": 38,
+          "id": 20,
+          "min_steps": 5,
+          "path_length": 6,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 21,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 22,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 76,
+          "id": 23,
+          "min_steps": 4,
+          "path_length": 7,
+          "solved": true
+        }
+      ],
+      "search_seconds": 0.18755988199998797,
+      "seed": 29,
+      "solved_by_budget": {
+        "8": 1,
+        "32": 8,
+        "96": 13
+      },
+      "train_seconds": 1.4965690440000117,
+      "training_last_batch_loss": 0.0027800798416137695
+    },
+    {
+      "arm": "jepa",
+      "checked_proofs": 8,
+      "heldout_latent_rank": 23,
+      "heldout_latent_std": 0.99773108959198,
+      "proof_bundle_sha256": "8fef21f2d116890ac0ebdd7f5fd91b9bf8057825b185335aecfb8ae1e1ede79b",
+      "rows": [
+        {
+          "checks": 96,
+          "id": 0,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 1,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 2,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 3,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 4,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 32,
+          "id": 5,
+          "min_steps": 4,
+          "path_length": 4,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 6,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 7,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 4,
+          "id": 8,
+          "min_steps": 3,
+          "path_length": 3,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 9,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 10,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 19,
+          "id": 11,
+          "min_steps": 6,
+          "path_length": 6,
+          "solved": true
+        },
+        {
+          "checks": 4,
+          "id": 12,
+          "min_steps": 3,
+          "path_length": 3,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 13,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 55,
+          "id": 14,
+          "min_steps": 5,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 39,
+          "id": 15,
+          "min_steps": 3,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 16,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 29,
+          "id": 17,
+          "min_steps": 5,
+          "path_length": 7,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 18,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 19,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 95,
+          "id": 20,
+          "min_steps": 5,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 21,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 22,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 96,
+          "id": 23,
+          "min_steps": 4,
+          "path_length": null,
+          "solved": false
+        }
+      ],
+      "search_seconds": 0.2802575919999981,
+      "seed": 43,
+      "solved_by_budget": {
+        "8": 2,
+        "32": 5,
+        "96": 8
+      },
+      "train_seconds": 1.216710293999995,
+      "training_last_batch_loss": 0.3885430097579956
+    },
+    {
+      "arm": "contrastive",
+      "checked_proofs": 19,
+      "heldout_latent_rank": 23,
+      "heldout_latent_std": 0.3242270052433014,
+      "proof_bundle_sha256": "c5d8879780e0a19d6949fd5136f698c15f2f42826958b349e5af7098cb397a5a",
+      "rows": [
+        {
+          "checks": 65,
+          "id": 0,
+          "min_steps": 6,
+          "path_length": 10,
+          "solved": true
+        },
+        {
+          "checks": 66,
+          "id": 1,
+          "min_steps": 5,
+          "path_length": 9,
+          "solved": true
+        },
+        {
+          "checks": 26,
+          "id": 2,
+          "min_steps": 6,
+          "path_length": 11,
+          "solved": true
+        },
+        {
+          "checks": 7,
+          "id": 3,
+          "min_steps": 4,
+          "path_length": 4,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 4,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 11,
+          "id": 5,
+          "min_steps": 4,
+          "path_length": 4,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 6,
+          "min_steps": 5,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 55,
+          "id": 7,
+          "min_steps": 6,
+          "path_length": 7,
+          "solved": true
+        },
+        {
+          "checks": 9,
+          "id": 8,
+          "min_steps": 3,
+          "path_length": 3,
+          "solved": true
+        },
+        {
+          "checks": 62,
+          "id": 9,
+          "min_steps": 5,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 8,
+          "id": 10,
+          "min_steps": 4,
+          "path_length": 4,
+          "solved": true
+        },
+        {
+          "checks": 55,
+          "id": 11,
+          "min_steps": 6,
+          "path_length": 8,
+          "solved": true
+        },
+        {
+          "checks": 74,
+          "id": 12,
+          "min_steps": 3,
+          "path_length": 3,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 13,
+          "min_steps": 6,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 17,
+          "id": 14,
+          "min_steps": 5,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 29,
+          "id": 15,
+          "min_steps": 3,
+          "path_length": 4,
+          "solved": true
+        },
+        {
+          "checks": 31,
+          "id": 16,
+          "min_steps": 5,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 17,
+          "id": 17,
+          "min_steps": 5,
+          "path_length": 5,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 18,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 59,
+          "id": 19,
+          "min_steps": 5,
+          "path_length": 7,
+          "solved": true
+        },
+        {
+          "checks": 37,
+          "id": 20,
+          "min_steps": 5,
+          "path_length": 6,
+          "solved": true
+        },
+        {
+          "checks": 93,
+          "id": 21,
+          "min_steps": 4,
+          "path_length": 9,
+          "solved": true
+        },
+        {
+          "checks": 96,
+          "id": 22,
+          "min_steps": 7,
+          "path_length": null,
+          "solved": false
+        },
+        {
+          "checks": 93,
+          "id": 23,
+          "min_steps": 4,
+          "path_length": 8,
+          "solved": true
+        }
+      ],
+      "search_seconds": 0.19543921400000386,
+      "seed": 43,
+      "solved_by_budget": {
+        "8": 2,
+        "32": 9,
+        "96": 19
+      },
+      "train_seconds": 1.398142091000011,
+      "training_last_batch_loss": 0.03678804636001587
+    }
+  ],
+  "holdout_sha256": "756f6c0dc2a913d0692ced7031baec3fa7d5ebad17f99a3cc018804cb13984bf",
+  "lean": "Lean (version 4.34.0, x86_64-unknown-linux-gnu, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)",
+  "parameters": 30188,
+  "protocol": {
+    "batch": 64,
+    "epochs": 18,
+    "max_checks": 96,
+    "seeds": [
+      17,
+      29,
+      43
+    ]
+  },
+  "torch": "2.16.0+cpu",
+  "train_edges": 1800,
+  "training_certificates_sha256": "796b99ba7fb0727c0946912fb51d59daa7a9884918676c50aa9938ae5a171431"
+}
