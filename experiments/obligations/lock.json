@@ -1,0 +1,21 @@
+{
+  "proofnet": "57c4e00534b242138713909050dcaf2162e34c4b",
+  "mathlib": "5ed2965256430c3649e86755f9576b54eca72435",
+  "lean": "4.34.0",
+  "holdout": "All ProofNet-Verified Rudin exercises in chapters 2 and 3, metadata filter only; no replacements",
+  "train": "77 separately authored statements reused from fusion; never use textbook proof fields",
+  "proposal": "First 16 unique ordinary Lean LibrarySearch matches at each of two anchors: the root and after intros (if it changes the goal). Apply candidate lemma, then common closure by solve_by_elim, simp_all or aesop. Whole proofs replay separately twice.",
+  "main": "Rank identical proposals by native-index order, lexical overlap, and an action-conditioned JEPA trained on actual post-apply states. Two learned scores: terminal similarity and nearest training state that the same closer could solve. Seeds 17/29/43.",
+  "budgets": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "maxPerAnchor": 16,
+  "edgeHB": 48000,
+  "nativeHB": 80000,
+  "scope": "Compare accepted proofs at a fixed candidate budget; native Lean exact? and aesop diagnostics separately. Not equal wall time or independent discovery. Test precomputation is only queried after charging candidate execution; ranking can't see successors for test."
+}
