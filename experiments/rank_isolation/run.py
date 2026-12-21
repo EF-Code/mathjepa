@@ -47,7 +47,6 @@ def trace_chunk(rows,math,out,cap):
         i=r["id"]
         c.append(f"\nnamespace Case{i}\n{r['open']}\n{r['helper']}\n"
                  f'example {r["goal"]} := by\n  classical\n  mj_premises "{i}"\n  sorry\nend Case{i}\n')
-    prior.save(out/"manifest.json",rows) if len(rows)==1 else None
     rc,raw=prior.run_lean(math,"".join(c),out/"trace.log")
     ok={int(x["id"]):x for l in raw.splitlines() if l.startswith("MJP|") for x in [json.loads(l[4:])]}
     observed=[]
@@ -73,26 +72,21 @@ def main():
     prior.IMPORTS="".join(f"import {line}\n" for line in (HERE/"imports.txt").read_text().splitlines())+"import Aesop\n"
     targets=panel(a.proofnet)
     prior.save(a.out/"manifest.json",targets)
+    if a.phase=="audit":
+        # A single script per independent process avoids reloading Lean imports
+        # 25 times; mj_check rolls back the environment after every certificate.
+        prior.certify(targets,prior.read(a.out/"test.json"),a.mathlib,a.out)
+        return
     blocks=[targets[j:j+2] for j in range(0,len(targets),2)]
     def work(block):
         d=a.out/str(block[0]["id"]);d.mkdir(exist_ok=True)
-        if a.phase=="trace":
-            observed,rc=trace_chunk(block,a.mathlib,d,48)
-            print("trace",d.name,rc,sum(bool(x["root"]) for x in observed),sum(len(x["proposals"]) for x in observed),flush=True)
-            return observed
-        observed=prior.read(d/"test.json")
-        prior.certify(block,observed,a.mathlib,d)
-        checked=prior.read(d/"audit.json")
-        print("checked",d.name,len(checked),flush=True)
-        return checked
+        observed,rc=trace_chunk(block,a.mathlib,d,48)
+        print("trace",d.name,rc,sum(bool(x["root"]) for x in observed),sum(len(x["proposals"]) for x in observed),flush=True)
+        return observed
     with cf.ThreadPoolExecutor(max_workers=a.workers) as pool:
-        done=list(pool.map(work,blocks))
-    if a.phase=="trace":
-        data=sum(done,[])
-        prior.save(a.out/"test.json",data)
-        blind=[{**r,"native":[],"proposals":[{k:q[k] for k in ("idx","intro","name","type","view")} for q in r["proposals"]]} for r in data]
-        prior.save(a.out/"blind.json",blind)
-    else:
-        prior.save(a.out/"audit.json",{k:v for part in done for k,v in part.items()})
+        data=sum(pool.map(work,blocks),[])
+    prior.save(a.out/"test.json",data)
+    blind=[{**r,"native":[],"proposals":[{k:q[k] for k in ("idx","intro","name","type","view")} for q in r["proposals"]]} for r in data]
+    prior.save(a.out/"blind.json",blind)
 
 if __name__=="__main__":main()
