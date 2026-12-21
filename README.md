@@ -1,5 +1,9 @@
 # MathJEPA
 
+> **Project status: retired (December 2026).** No further development is planned. This repository preserves the experiments and Lean replay scripts.
+>
+> The [final controlled comparison](experiments/rank_isolation) gave the same candidates and four attempts per problem to both methods. Symbolic ranking solved **20/30** problems; the three JEPA runs solved **8–11/30**. Both approaches reached **2/20** on a separate textbook set, where only two problems had a verified solution in the shared candidate pool. The results do not rule out other JEPA designs.
+
 **MathJEPA** investigates whether a from-scratch, action-conditioned latent
 predictor can help solve difficult mathematics without a next-token training
 objective. **ProofJEPA** is the first formal-proving system in the project.
@@ -28,8 +32,7 @@ each; Lean verifies the exact selected chain, not a replacement proof.
   to previously seen states still count. Output proof paths are checked
   twice in independent Lean processes and audited for nonstandard axioms.
 - Exact symbolic normalizers can solve this elementary domain; the pilot
-  checks the experimental plumbing, not competitiveness. We do not move
-  to larger training until there is a meaningful held-out endpoint result.
+  checks the experimental plumbing, not competitiveness.
 
 See [research notes](docs/research.md).
 
