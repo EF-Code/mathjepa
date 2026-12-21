@@ -1,0 +1,16 @@
+Mathlib.Analysis.InnerProductSpace.Spectrum
+Mathlib.Analysis.SpecialFunctions.Log.Basic
+Mathlib.Analysis.Calculus.Deriv.Add
+Mathlib.Analysis.Calculus.Deriv.Mul
+Mathlib.Analysis.Complex.Basic
+Mathlib.Topology.MetricSpace.ProperSpace
+Mathlib.Topology.MetricSpace.Perfect
+Mathlib.Topology.Baire.CompleteMetrizable
+Mathlib.Topology.Instances.EReal.Lemmas
+Mathlib.Topology.Order.LiminfLimsup
+Mathlib.Topology.Connected.LocallyPathConnected
+Mathlib.Topology.Separation.CompletelyRegular
+Mathlib.Topology.Separation.Regular
+Mathlib.Topology.Compactness.CountablyCompact
+Mathlib.Topology.UniformSpace.UniformConvergence
+Mathlib.Topology.UniformSpace.HeineCantor
