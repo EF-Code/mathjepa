@@ -1,0 +1,21 @@
+{
+  "protocol": "Ranking isolation, not open-ended theorem discovery. No test label or transition is exposed before policies are frozen.",
+  "revisions": {
+    "proofnet": "57c4e00534b242138713909050dcaf2162e34c4b",
+    "mathlib": "5ed2965256430c3649e86755f9576b54eca72435",
+    "lean": "4.34.0",
+    "model_source": "2a9a5d9f48e64fba8fe38254f9585f2a34ba0fd8"
+  },
+  "textbook": "All Munkres ProofNet-Verified indices 115–134 inclusive, statement only, no replacements. Minimum 8 independently certified available goals for an interpretable comparison.",
+  "controls": "All 30 separately authored undergraduate control statements in controls.py; coverage-enriched by design, reported separately. Minimum 15 certified and at least 3 distinct covered families.",
+  "pool": "First 48 unique ordinary raw library-index candidates per nonidentical anchor, root and after intros. No proof information or success labels used in candidate collection. All policies use exactly these candidates. No candidate time exceptions become successes.",
+  "execution": "Same common execution: apply 48000 Lean heartbeats and closer 48000 Lean heartbeats, at most once per candidate, intros shared/cacheable. Fixed attempts 1, 2, 4, 8, 16, 32, 96. Not wall clock matched.",
+  "primary": "Kernel-audited solves within 4 candidate attempts, absolute delta and paired wins/losses; symbolic reciprocal-rank fusion of Lean index and typed goal/premise text (constant 8). Index and typed lexical order as additional baselines.",
+  "neural": "Reuse obligations architecture/training without changes, seeds 17,29,43. Primary inference policy 0.75 reachable-neighborhood and 0.25 terminal cosine; independently score all three seeds and report terminal-only and frozen-shuffle diagnostics. No tuning against the holdout.",
+  "decision": "Keep this design only if at least two of three seeds beat the strongest measured symbolic baseline at four attempts (predeclared RRF primary, also compare index and lexical), with at least 3 additional solves on a coverage-qualified set and non-negative result versus RRF at eight. A control-only win does not establish textbook gains. Report weak coverage as inconclusive on that panel.",
+  "file_sha256": {
+    "controls.py": "93068dfff168a5336f503270ec05112d9f6608ef5731d16b98bc421292f0b36f",
+    "imports.txt": "9b1886ee43beb2b94e7cf6ddc52ea457ddf4d1d169ac55212312855867d78e3b"
+  }
+}
+
